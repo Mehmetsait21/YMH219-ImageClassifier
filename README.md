@@ -81,5 +81,5 @@ Veri seti boyutu nedeniyle depoya eklenmemiştir; eğitilmiş model `ImageClassi
 - Derin öğrenme (CNN / transfer learning) ile doğruluk artırılabilir; ancak bu x64 ortam gerektirir.
 
 ## Geliştiren
-- Ad Soyad: ADIN SOYADIN
-- Öğrenci No: NUMARAN
+- Ad Soyad: Mehmet Sait TAYŞİ
+- Öğrenci No: 250541074 
